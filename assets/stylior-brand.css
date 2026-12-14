@@ -1,37 +1,29 @@
-/* Stylior — Color Pop fashion (coral + teal gradients) */
+/* Stylior monochrome theme */
 
 :root {
-  --stylior-ink: #1b1b2f;
-  --stylior-coral: #ff5a45;
-  --stylior-coral-deep: #e63d2a;
-  --stylior-teal: #12b5a7;
-  --stylior-teal-deep: #0a8f84;
-  --stylior-sun: #ffc857;
-  --stylior-blush: #ff8fb8;
-  --stylior-cream: #fff5eb;
+  --stylior-ink: #000000;
+  --stylior-coral: #000000;
+  --stylior-coral-deep: #333333;
+  --stylior-teal: #000000;
+  --stylior-teal-deep: #333333;
+  --stylior-sun: #ffffff;
+  --stylior-blush: #ffffff;
+  --stylior-cream: #ffffff;
   --stylior-white: #ffffff;
-  --stylior-muted: #5c5a72;
+  --stylior-muted: #666666;
   --stylior-radius: 22px;
   --stylior-radius-sm: 14px;
   --stylior-radius-pill: 999px;
-  --stylior-page-gradient: linear-gradient(
-    155deg,
-    #ffe0c8 0%,
-    #ffc9de 28%,
-    #c8f3ef 58%,
-    #ffe9a8 100%
-  );
+  --stylior-page-background: #ffffff;
 }
 
-/* Full-site colorful canvas */
 html {
-  background: var(--stylior-page-gradient);
-  background-attachment: fixed;
+  background: var(--stylior-page-background);
 }
 
 body,
 .page-wrapper {
-  background: transparent !important;
+  background: #ffffff !important;
 }
 
 body::before {
@@ -40,16 +32,9 @@ body::before {
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  background:
-    radial-gradient(ellipse 70% 50% at 10% 15%, rgba(255, 90, 69, 0.28), transparent 55%),
-    radial-gradient(ellipse 60% 45% at 90% 10%, rgba(18, 181, 167, 0.26), transparent 50%),
-    radial-gradient(ellipse 55% 40% at 70% 85%, rgba(255, 200, 87, 0.3), transparent 55%),
-    radial-gradient(ellipse 50% 35% at 15% 80%, rgba(255, 143, 184, 0.22), transparent 50%),
-    var(--stylior-page-gradient);
-  background-attachment: fixed;
+  background: none;
 }
 
-/* Full-width gradient header */
 #header-group {
   position: sticky;
   top: 0;
@@ -79,30 +64,16 @@ body::before {
   border-radius: 0;
   overflow: hidden;
   width: 100%;
-  background: linear-gradient(
-    105deg,
-    #ff7a59 0%,
-    #ff8fb8 28%,
-    #ffc857 55%,
-    #12b5a7 82%,
-    #4fd1c5 100%
-  ) !important;
+  background: #000000 !important;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
-  box-shadow: 0 8px 28px rgba(255, 90, 69, 0.22);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.18);
   border: none;
 }
 
 #header-group header-component[transparent] .header__row--top,
 #header-group header-component[data-sticky-state='active'] .header__row--top {
-  background: linear-gradient(
-    105deg,
-    #ff6b4a 0%,
-    #ff7eb6 30%,
-    #ffd36a 55%,
-    #0a8f84 85%,
-    #12b5a7 100%
-  ) !important;
+  background: #000000 !important;
 }
 
 #header-group .header__row--top {
@@ -124,7 +95,7 @@ body::before {
   -webkit-background-clip: unset;
   background-clip: unset;
   color: #fff !important;
-  text-shadow: 0 2px 10px rgba(27, 27, 47, 0.18);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
 }
 
 #header-group .header__menu-link,
@@ -171,13 +142,13 @@ body::before {
   padding: 10px;
   border-radius: var(--stylior-radius);
   background: rgba(255, 255, 255, 0.55);
-  box-shadow: 0 8px 28px rgba(27, 27, 47, 0.06);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.06);
   transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
 .product-card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 40px rgba(255, 90, 69, 0.16);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
 }
 
 .product-card .price,
@@ -252,7 +223,7 @@ s {
   width: 320px;
   height: 320px;
   border-radius: 50%;
-  background: rgba(255, 90, 69, 0.22);
+  background: rgba(0, 0, 0, 0.12);
   top: -60px;
   right: -40px;
   filter: blur(10px);
@@ -270,12 +241,12 @@ s {
   width: 100%;
   height: auto;
   object-fit: contain;
-  filter: drop-shadow(0 24px 40px rgba(27, 27, 47, 0.2));
+  filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.2));
 }
 
 .stylior-callouts__image--placeholder {
   aspect-ratio: 3 / 4;
-  background: linear-gradient(165deg, #ff8a7a, #12b5a7);
+  background: #333333;
   border-radius: var(--stylior-radius);
   display: grid;
   place-items: center;
@@ -307,13 +278,13 @@ s {
   text-transform: uppercase;
   line-height: 1.35;
   white-space: nowrap;
-  box-shadow: 0 10px 24px rgba(255, 90, 69, 0.2);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
 }
 
 .stylior-callout__line {
   position: absolute;
   height: 2px;
-  background: linear-gradient(90deg, var(--stylior-coral), var(--stylior-teal));
+  background: #000000;
   transform-origin: left center;
   pointer-events: none;
 }
@@ -345,10 +316,10 @@ s {
   }
 }
 
-/* Campaign — deep teal night */
+/* Campaign */
 .stylior-campaign {
   position: relative;
-  background: linear-gradient(135deg, #063d3a 0%, #0f766e 45%, #ff5a45 140%);
+  background: #000000;
   padding: 28px 16px 56px;
 }
 
@@ -361,7 +332,7 @@ s {
   margin: 0 auto;
   border-radius: var(--stylior-radius);
   overflow: hidden;
-  box-shadow: 0 20px 50px rgba(6, 61, 58, 0.35);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
 }
 
 .stylior-campaign__cell {
@@ -379,7 +350,7 @@ s {
 }
 
 .stylior-campaign__placeholder {
-  background: linear-gradient(160deg, #12b5a7, #063d3a);
+  background: #333333;
 }
 
 .stylior-campaign__overlay {
@@ -391,7 +362,7 @@ s {
   z-index: 2;
   text-align: center;
   padding: 24px;
-  background: linear-gradient(180deg, rgba(6, 61, 58, 0.15), rgba(6, 61, 58, 0.55));
+  background: rgba(0, 0, 0, 0.4);
 }
 
 .stylior-campaign__title {
@@ -424,9 +395,9 @@ s {
   }
 }
 
-/* Dual collections — split coral / teal */
+/* Dual collections */
 .stylior-dual {
-  background: linear-gradient(90deg, #ff6b57 0%, #ff8f6b 48%, #12b5a7 52%, #0a8f84 100%);
+  background: #ffffff;
   padding: 20px 16px 56px;
 }
 
@@ -445,7 +416,7 @@ s {
   overflow: hidden;
   aspect-ratio: 4 / 5;
   text-decoration: none;
-  box-shadow: 0 16px 40px rgba(27, 27, 47, 0.2);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
   border: 3px solid rgba(255, 255, 255, 0.55);
 }
 
@@ -463,7 +434,7 @@ s {
 }
 
 .stylior-dual__placeholder {
-  background: linear-gradient(160deg, #ff8a7a, #12b5a7);
+  background: #eeeeee;
 }
 
 .stylior-dual__badge {
@@ -484,7 +455,7 @@ s {
 
 @media (max-width: 749px) {
   .stylior-dual {
-    background: linear-gradient(180deg, #ff6b57 0%, #12b5a7 100%);
+    background: #ffffff;
   }
 
   .stylior-dual__grid {
@@ -559,14 +530,14 @@ s {
   width: 42px;
   height: 42px;
   border-radius: 50%;
-  border: 1px solid rgba(27, 27, 47, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.1);
   background: #fff;
   color: var(--stylior-ink);
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 8px 20px rgba(27, 27, 47, 0.12);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
   transition: background 0.2s ease, color 0.2s ease, opacity 0.2s ease;
 }
 
@@ -606,8 +577,8 @@ s {
   overflow: hidden;
   scroll-snap-align: start;
   background: #fff;
-  box-shadow: 0 12px 32px rgba(27, 27, 47, 0.1);
-  border: 1px solid rgba(27, 27, 47, 0.06);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(0, 0, 0, 0.06);
 }
 
 .stylior-reviews__card--quote {
@@ -667,9 +638,9 @@ s {
   display: none;
 }
 
-/* Newsletter — coral blast */
+/* Newsletter */
 .stylior-newsletter {
-  background: linear-gradient(120deg, #ff5a45 0%, #ff7a59 40%, #ff8fb8 100%);
+  background: #000000;
   border-top: none;
   border-bottom: none;
   padding: 52px 24px;
@@ -706,7 +677,7 @@ s {
   border-radius: var(--stylior-radius-pill);
   padding: 6px 6px 6px 20px;
   background: #fff;
-  box-shadow: 0 12px 30px rgba(27, 27, 47, 0.18);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
 }
 
 .stylior-newsletter__form input[type='email'] {
@@ -730,7 +701,7 @@ s {
   height: 48px;
   border: 0;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--stylior-teal), var(--stylior-teal-deep));
+  background: #000000;
   color: #fff;
   cursor: pointer;
   display: grid;
@@ -758,10 +729,10 @@ s {
   width: 56px;
   height: 56px;
   border-radius: 50%;
-  background: linear-gradient(135deg, var(--stylior-teal), #25d366);
+  background: #000000;
   display: grid;
   place-items: center;
-  box-shadow: 0 10px 28px rgba(18, 181, 167, 0.45);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
   transition: transform 0.25s ease;
 }
 
@@ -803,17 +774,14 @@ s {
 
 /* Professional footer */
 .stylior-pro-footer {
-  background:
-    radial-gradient(ellipse 55% 40% at 90% 0%, rgba(255, 90, 69, 0.18), transparent 55%),
-    radial-gradient(ellipse 45% 35% at 0% 30%, rgba(18, 181, 167, 0.12), transparent 50%),
-    #12121a;
-  color: #f5f3ef;
+  background: #000000;
+  color: #ffffff;
   padding: 0;
   margin-top: 48px;
 }
 
 .stylior-pro-footer__subscribe {
-  background: linear-gradient(115deg, #ff5a45 0%, #ff6f55 42%, #ff8fb8 100%);
+  background: #111111;
   border-bottom: 1px solid rgba(255, 255, 255, 0.12);
 }
 
@@ -864,7 +832,7 @@ s {
   border-radius: var(--stylior-radius-pill);
   padding: 6px 6px 6px 20px;
   background: #fff;
-  box-shadow: 0 14px 36px rgba(27, 27, 47, 0.22);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.22);
 }
 
 .stylior-pro-footer__form input[type='email'] {
@@ -913,7 +881,7 @@ s {
 }
 
 .stylior-pro-footer__form-msg--error {
-  color: #fff4cc;
+  color: #ffffff;
 }
 
 .stylior-pro-footer__inner {
@@ -963,7 +931,7 @@ s {
   max-width: 34ch;
   font-size: 0.95rem;
   line-height: 1.65;
-  color: rgba(245, 243, 239, 0.7);
+  color: rgba(255, 255, 255, 0.7);
 }
 
 .stylior-pro-footer__social {
@@ -1016,7 +984,7 @@ s {
 }
 
 .stylior-pro-footer__links a {
-  color: rgba(245, 243, 239, 0.68);
+  color: rgba(255, 255, 255, 0.68);
   text-decoration: none;
   font-size: 0.925rem;
   transition: color 0.2s ease, padding-left 0.2s ease;
@@ -1040,14 +1008,14 @@ s {
   font-size: 0.68rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(245, 243, 239, 0.42);
+  color: rgba(255, 255, 255, 0.42);
   margin-bottom: 5px;
 }
 
 .stylior-pro-footer__contact a,
 .stylior-pro-footer__contact p {
   margin: 0;
-  color: rgba(245, 243, 239, 0.9);
+  color: rgba(255, 255, 255, 0.9);
   text-decoration: none;
   font-size: 0.925rem;
   line-height: 1.55;
@@ -1069,7 +1037,7 @@ s {
 .stylior-pro-footer__bottom p {
   margin: 0;
   font-size: 0.8rem;
-  color: rgba(245, 243, 239, 0.48);
+  color: rgba(255, 255, 255, 0.48);
 }
 
 .stylior-pro-footer__policies {
@@ -1080,7 +1048,7 @@ s {
 
 .stylior-pro-footer__policies a {
   font-size: 0.8rem;
-  color: rgba(245, 243, 239, 0.52);
+  color: rgba(255, 255, 255, 0.52);
   text-decoration: none;
   transition: color 0.2s ease;
 }
@@ -1152,7 +1120,7 @@ s {
   min-height: var(--stylior-hero-min-height, 90vh);
   display: block;
   overflow: hidden;
-  background: #1b1b2f;
+  background: #000000;
   color: #fff;
   border-radius: 0;
 }
@@ -1183,7 +1151,7 @@ s {
 }
 
 .stylior-hero__placeholder {
-  background: linear-gradient(160deg, #1b1b2f 0%, #0a8f84 55%, #ff5a45 140%);
+  background: #111111;
 }
 
 .stylior-hero__shade,
@@ -1206,7 +1174,7 @@ s {
 
 /* Hero carousel — peek slides + content below */
 .section-stylior-hero-carousel {
-  background: #fff6ee;
+  background: #ffffff;
 }
 
 .stylior-hero-carousel {
@@ -1217,7 +1185,7 @@ s {
   position: relative;
   padding: 18px 0 56px;
   color: var(--stylior-ink);
-  background: #fff6ee;
+  background: #ffffff;
 }
 
 .stylior-hero-carousel__stage {
@@ -1254,7 +1222,7 @@ s {
   display: block;
   overflow: hidden;
   border-radius: var(--hero-radius);
-  box-shadow: 0 18px 48px rgba(27, 27, 47, 0.16);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.16);
 }
 
 .stylior-hero-carousel__media-link {
@@ -1273,7 +1241,7 @@ s {
 }
 
 .stylior-hero-carousel__placeholder {
-  background: linear-gradient(118deg, #c9a46a 0%, #8d6b3a 38%, #1b2a4a 100%);
+  background: #333333;
 }
 
 .stylior-hero-carousel__overlay {
@@ -1292,7 +1260,7 @@ s {
   font-family: Georgia, 'Times New Roman', serif;
   font-size: clamp(3.2rem, 11vw, 8rem);
   line-height: 0.85;
-  color: #152238;
+  color: #000000;
   font-style: italic;
   font-weight: 400;
   letter-spacing: 0.01em;
@@ -1310,7 +1278,7 @@ s {
   font-weight: 800;
   letter-spacing: 0.14em;
   line-height: 0.92;
-  color: #e6c98a;
+  color: #ffffff;
   text-transform: uppercase;
   text-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
 }
@@ -1330,7 +1298,7 @@ s {
   align-items: center;
   justify-content: center;
   cursor: pointer;
-  box-shadow: 0 10px 24px rgba(255, 90, 69, 0.35);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
   transition: transform 0.2s ease, background 0.2s ease;
 }
 
@@ -1404,7 +1372,7 @@ s {
   font-size: 0.95rem;
   font-weight: 700;
   letter-spacing: 0.01em;
-  box-shadow: 0 10px 24px rgba(255, 90, 69, 0.28);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
   transition: background 0.2s ease, transform 0.2s ease;
 }
 
@@ -1472,7 +1440,7 @@ s {
   overflow: hidden;
   text-decoration: none;
   color: inherit;
-  box-shadow: 0 18px 44px rgba(27, 27, 47, 0.18);
+  box-shadow: 0 18px 44px rgba(0, 0, 0, 0.18);
   border: 3px solid rgba(255, 255, 255, 0.65);
 }
 
@@ -1486,7 +1454,7 @@ s {
 }
 
 .stylior-banner__placeholder {
-  background: linear-gradient(160deg, #12b5a7, #1b1b2f);
+  background: #333333;
 }
 
 .stylior-banner__overlay {
@@ -1528,7 +1496,7 @@ s {
   padding: 0 20px;
   border: 2px solid var(--stylior-teal);
   border-radius: var(--stylior-radius-pill);
-  background: linear-gradient(90deg, rgba(18, 181, 167, 0.12), rgba(255, 90, 69, 0.12));
+  background: #ffffff;
   color: var(--stylior-ink);
   font-size: 0.72rem;
   letter-spacing: 0.12em;
@@ -1560,7 +1528,7 @@ s {
 .stylior-size-chart__backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(27, 27, 47, 0.55);
+  background: rgba(0, 0, 0, 0.55);
 }
 
 .stylior-size-chart__panel {
@@ -1569,9 +1537,9 @@ s {
   width: min(920px, 100%);
   max-height: min(90vh, 960px);
   overflow: auto;
-  background: linear-gradient(160deg, #fff5eb, #ffe0f0);
+  background: #ffffff;
   border-radius: var(--stylior-radius);
-  box-shadow: 0 22px 60px rgba(27, 27, 47, 0.3);
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.3);
   border: 2px solid rgba(255, 255, 255, 0.8);
 }
 
@@ -1583,9 +1551,9 @@ s {
   justify-content: space-between;
   gap: 16px;
   padding: 16px 20px;
-  background: rgba(255, 245, 235, 0.95);
+  background: rgba(255, 255, 255, 0.95);
   backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(255, 90, 69, 0.2);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
 }
 
 .stylior-size-chart__title {
@@ -1624,7 +1592,7 @@ html.stylior-size-chart-open {
   overflow: hidden;
 }
 
-/* Product list section breathing room on gradient */
+/* Product list section breathing room */
 .shopify-section:has(.product-list),
 .shopify-section:has(product-list) {
   position: relative;

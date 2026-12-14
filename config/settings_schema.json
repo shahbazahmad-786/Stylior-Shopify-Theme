@@ -460,10 +460,10 @@
         "type": "color_palette",
         "id": "color_palette",
         "default": {
-          "background": "#FFF5EB",
-          "foreground": "#1B1B2F",
-          "color1": "#FF5A45",
-          "color2": "#12B5A7"
+          "background": "#FFFFFF",
+          "foreground": "#000000",
+          "color1": "#000000",
+          "color2": "#000000"
         }
       }
     ]

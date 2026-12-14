@@ -76,7 +76,7 @@
     "button_border_radius_secondary": 14,
     "cart_type": "drawer",
     "cart_price_font": "body",
-    "drawer_background_color": "#FFF8F2",
+    "drawer_background_color": "#FFFFFF",
     "drawer_text_color": "{{ settings.color_palette.foreground }}",
     "drawer_border_color": "{{ settings.color_palette.color1 }}",
     "icon_stroke": "thin",
@@ -108,10 +108,10 @@
     "variant_button_width": "equal-width-buttons",
     "content_for_index": [],
     "color_palette": {
-      "background": "#FFF5EB",
-      "foreground": "#1B1B2F",
-      "color1": "#FF5A45",
-      "color2": "#12B5A7"
+      "background": "#FFFFFF",
+      "foreground": "#000000",
+      "color1": "#000000",
+      "color2": "#000000"
     }
   },
   "presets": {
@@ -133,7 +133,7 @@
       "palette_secondary_button_text": "{{ settings.color_palette.foreground }}",
       "palette_secondary_button_border": "{{ settings.color_palette.foreground }}",
       "button_border_radius_secondary": 14,
-      "drawer_background_color": "#FFF8F2",
+      "drawer_background_color": "#FFFFFF",
       "drawer_text_color": "{{ settings.color_palette.foreground }}",
       "drawer_border_color": "{{ settings.color_palette.color1 }}",
       "palette_input_background": "#ffffff",
@@ -155,10 +155,10 @@
       "palette_selected_variant_border": "{{ settings.color_palette.color1 }}",
       "variant_button_radius": 12,
       "color_palette": {
-        "background": "#FFF5EB",
-        "foreground": "#1B1B2F",
-        "color1": "#FF5A45",
-        "color2": "#12B5A7"
+        "background": "#FFFFFF",
+        "foreground": "#000000",
+        "color1": "#000000",
+        "color2": "#000000"
       }
     }
   }
