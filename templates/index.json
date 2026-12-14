@@ -295,61 +295,6 @@
         "padding-block-end": 48
       }
     },
-    "stylior_reviews": {
-      "type": "stylior-testimonials",
-      "blocks": {
-        "review_1": {
-          "type": "review",
-          "settings": {
-            "quote": "Bhai quality zabardast hai. Fabric soft hai aur print bilkul clear. Dost bhi pooch rahe thay kahan se li.",
-            "name": "Ahmed Raza",
-            "city": "Lahore"
-          }
-        },
-        "review_2": {
-          "type": "review",
-          "settings": {
-            "quote": "Pehle socha tha online risky hoga, lekin parcel bhi neat tha aur size chart se fit spot on aa gayi.",
-            "name": "Hassan Ali",
-            "city": "Karachi"
-          }
-        },
-        "review_3": {
-          "type": "review",
-          "settings": {
-            "quote": "Color live mein aur bhi acha lag raha hai. Oversized look perfect hai daily wear ke liye.",
-            "name": "Ayesha Khan",
-            "city": "Islamabad"
-          }
-        },
-        "review_4": {
-          "type": "review",
-          "settings": {
-            "quote": "Delivery time pe aa gaya aur packing premium feel deti hai. Stylior ka standard clear hai.",
-            "name": "Usman Malik",
-            "city": "Multan"
-          }
-        },
-        "review_5": {
-          "type": "review",
-          "settings": {
-            "quote": "Gift ke liye order kiya tha, unboxing se hi impression ban gaya. Size guide follow ki to perfect fit mil gayi.",
-            "name": "Fatima Noor",
-            "city": "Faisalabad"
-          }
-        }
-      },
-      "block_order": [
-        "review_1",
-        "review_2",
-        "review_3",
-        "review_4",
-        "review_5"
-      ],
-      "settings": {
-        "heading": "What People Say"
-      }
-    },
     "product_list_FfHjCX": {
       "type": "product-list",
       "blocks": {
@@ -548,12 +493,67 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
+    },
+    "stylior_reviews": {
+      "type": "stylior-testimonials",
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "quote": "Bhai quality zabardast hai. Fabric soft hai aur print bilkul clear. Dost bhi pooch rahe thay kahan se li.",
+            "name": "Ahmed Raza",
+            "city": "Lahore"
+          }
+        },
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "quote": "Pehle socha tha online risky hoga, lekin parcel bhi neat tha aur size chart se fit spot on aa gayi.",
+            "name": "Hassan Ali",
+            "city": "Karachi"
+          }
+        },
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "quote": "Color live mein aur bhi acha lag raha hai. Oversized look perfect hai daily wear ke liye.",
+            "name": "Ayesha Khan",
+            "city": "Islamabad"
+          }
+        },
+        "review_4": {
+          "type": "review",
+          "settings": {
+            "quote": "Delivery time pe aa gaya aur packing premium feel deti hai. Stylior ka standard clear hai.",
+            "name": "Usman Malik",
+            "city": "Multan"
+          }
+        },
+        "review_5": {
+          "type": "review",
+          "settings": {
+            "quote": "Gift ke liye order kiya tha, unboxing se hi impression ban gaya. Size guide follow ki to perfect fit mil gayi.",
+            "name": "Fatima Noor",
+            "city": "Faisalabad"
+          }
+        }
+      },
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3",
+        "review_4",
+        "review_5"
+      ],
+      "settings": {
+        "heading": "What People Say"
+      }
     }
   },
   "order": [
     "stylior_hero",
     "product_list_styles",
-    "stylior_reviews",
-    "product_list_FfHjCX"
+    "product_list_FfHjCX",
+    "stylior_reviews"
   ]
 }
